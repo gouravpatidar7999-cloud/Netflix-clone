@@ -106,3 +106,31 @@ nav {
     font-weight: bold;
     font-size: 25px;
 }
+
+/* Movies */
+.movie {
+    padding: 40px 8%;
+    padding-right: 0px;
+}
+
+.movie h2 {
+    margin-bottom: 20px;
+}
+
+.movie-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+}
+
+.movie-container img{
+    width:180px;
+    height:225px;
+    object-fit:cover;
+    border-radius:8px;
+    transition: transform 0.3s;
+}
+
+.movie-container img:hover{
+    transform:scale(1.08);
+}
