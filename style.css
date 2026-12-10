@@ -123,14 +123,50 @@ nav {
     overflow-x: auto;
 }
 
-.movie-container img{
-    width:180px;
-    height:225px;
-    object-fit:cover;
-    border-radius:8px;
+.movie-container img {
+    width: 180px;
+    height: 225px;
+    object-fit: cover;
+    border-radius: 8px;
     transition: transform 0.3s;
 }
 
-.movie-container img:hover{
-    transform:scale(1.08);
+.movie-container img:hover {
+    transform: scale(1.08);
+}
+
+/* Reasons  */
+.reason {
+    padding: 40px 8%;
+}
+
+.reason h2 {
+    margin-bottom: 15px;
+}
+
+.reason-container {
+    display: flex;
+}
+
+.reason-container div {
+    margin: 10px;
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(to bottom, #192247,
+            #210E17);
+    border-radius: 16px;
+}
+
+.reason-container div h2 {
+    margin-bottom: 20px;
+    font-size: 27px;
+}
+
+.element {
+    padding: 20px;
+}
+
+.element p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 20px;
 }
