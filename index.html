@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Netflix</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -12,10 +13,15 @@
     <!-- Navigation Section -->
     <header>
         <nav>
-            <h1>NETFLIX</h1>
+            <h1 class="logo">NETFLIX</h1>
             <div>
-                <button>English</button>
-                <button>Sign In</button>
+                <button class="btn">
+                    <select class="dropdown" type="dropdown">
+                        <option selected>English</option>
+                        <option>Hindi</option>
+                    </select>
+                </button>
+                <button class="btn-one">Sign In</button>
             </div>
         </nav>
     </header>
