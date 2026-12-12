@@ -90,6 +90,20 @@ nav {
     margin-bottom: 20px;
 }
 
+.email-box{
+    text-align:center;
+}
+
+.email{
+    margin-top: 20px;
+    margin-bottom: 100px;
+}
+
+.email p{
+    text-align:center;
+    margin-bottom: 18px;
+}
+
 .email-box input {
     padding: 20px;
     width: 50%;
